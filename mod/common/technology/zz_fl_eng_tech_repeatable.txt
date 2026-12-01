@@ -39,7 +39,6 @@ tech_repeatable_weapon_type_explosive_damage = {
 	cost_per_level = @repeatableTechLevelCost
 	tier = @repeatableTechTier
 	category = { propulsion }
-	ai_update_type = military
 	levels = -1
 	prerequisites = {
 		OR = {
@@ -51,13 +50,9 @@ tech_repeatable_weapon_type_explosive_damage = {
 	weight_modifier = { factor = @repatableTechFactor }
 	ai_weight = {
 		factor = 1.0
-		modifier = {
-			factor = @favored_weapon_ai_tech_factor
-			is_preferred_weapons = weapon_type_explosive
-		}
-		modifier = {
-			factor = @disfavored_weapon_ai_tech_factor
-			NOT = { is_preferred_weapons = weapon_type_explosive }
+		inline_script = {
+			script = ai/weapon_preference_weight
+			WEAPON_TYPE = weapon_type_explosive
 		}
 	}
 	weight_groups = { repeatable }
@@ -72,7 +67,6 @@ tech_repeatable_weapon_type_explosive_fire_rate = {
 	cost_per_level = @repeatableTechLevelCost
 	tier = @repeatableTechTier
 	category = { propulsion }
-	ai_update_type = military
 	levels = -1
 	prerequisites = {
 		OR = {
@@ -84,13 +78,9 @@ tech_repeatable_weapon_type_explosive_fire_rate = {
 	weight_modifier = { factor = @repatableTechFactor }
 	ai_weight = {
 		factor = 1.0
-		modifier = {
-			factor = @favored_weapon_ai_tech_factor
-			is_preferred_weapons = weapon_type_explosive
-		}
-		modifier = {
-			factor = @disfavored_weapon_ai_tech_factor
-			NOT = { is_preferred_weapons = weapon_type_explosive }
+		inline_script = {
+			script = ai/weapon_preference_weight
+			WEAPON_TYPE = weapon_type_explosive
 		}
 	}
 	weight_groups = { repeatable }
@@ -105,20 +95,15 @@ tech_repeatable_weapon_type_kinetic_damage = {
 	cost_per_level = @repeatableTechLevelCost
 	tier = @repeatableTechTier
 	category = { propulsion }
-	ai_update_type = military
 	levels = -1
 	prerequisites = { tech_mass_drivers_3 }
 	weight = @repeatableTechWeight
 	weight_modifier = { factor = @repatableTechFactor }
 	ai_weight = {
 		factor = 1.0
-		modifier = {
-			factor = @favored_weapon_ai_tech_factor
-			is_preferred_weapons = weapon_type_kinetic
-		}
-		modifier = {
-			factor = @disfavored_weapon_ai_tech_factor
-			NOT = { is_preferred_weapons = weapon_type_kinetic }
+		inline_script = {
+			script = ai/weapon_preference_weight
+			WEAPON_TYPE = weapon_type_kinetic
 		}
 	}
 	weight_groups = { repeatable }
@@ -133,20 +118,15 @@ tech_repeatable_weapon_type_kinetic_fire_rate = {
 	cost_per_level = @repeatableTechLevelCost
 	tier = @repeatableTechTier
 	category = { propulsion }
-	ai_update_type = military
 	levels = -1
 	prerequisites = { tech_mass_drivers_3 }
 	weight = @repeatableTechWeight
 	weight_modifier = { factor = @repatableTechFactor }
 	ai_weight = {
 		factor = 1.0
-		modifier = {
-			factor = @favored_weapon_ai_tech_factor
-			is_preferred_weapons = weapon_type_kinetic
-		}
-		modifier = {
-			factor = @disfavored_weapon_ai_tech_factor
-			NOT = { is_preferred_weapons = weapon_type_kinetic }
+		inline_script = {
+			script = ai/weapon_preference_weight
+			WEAPON_TYPE = weapon_type_kinetic
 		}
 	}
 	weight_groups = { repeatable }
@@ -180,7 +160,6 @@ fl_repeatable_weapon_type_explosive_damage_fire_rate = {
 	cost_per_level = @repeatableTechLevelCost
 	tier = @repeatableTechTier
 	category = { propulsion }
-	ai_update_type = military
 	levels = -1
 	prerequisites = {
 		OR = {
@@ -192,13 +171,9 @@ fl_repeatable_weapon_type_explosive_damage_fire_rate = {
 	weight_modifier = { factor = @repatableTechFactor }
 	ai_weight = {
 		factor = 1.0
-		modifier = {
-			factor = @favored_weapon_ai_tech_factor
-			is_preferred_weapons = weapon_type_explosive
-		}
-		modifier = {
-			factor = @disfavored_weapon_ai_tech_factor
-			NOT = { is_preferred_weapons = weapon_type_explosive }
+		inline_script = {
+			script = ai/weapon_preference_weight
+			WEAPON_TYPE = weapon_type_explosive
 		}
 	}
 	weight_groups = { repeatable }
@@ -215,20 +190,15 @@ fl_repeatable_weapon_type_kinetic_damage_fire_rate = {
 	cost_per_level = @repeatableTechLevelCost
 	tier = @repeatableTechTier
 	category = { propulsion }
-	ai_update_type = military
 	levels = -1
 	prerequisites = { tech_mass_drivers_3 }
 	weight = @repeatableTechWeight
 	weight_modifier = { factor = @repatableTechFactor }
 	ai_weight = {
 		factor = 1.0
-		modifier = {
-			factor = @favored_weapon_ai_tech_factor
-			is_preferred_weapons = weapon_type_kinetic
-		}
-		modifier = {
-			factor = @disfavored_weapon_ai_tech_factor
-			NOT = { is_preferred_weapons = weapon_type_kinetic }
+		inline_script = {
+			script = ai/weapon_preference_weight
+			WEAPON_TYPE = weapon_type_kinetic
 		}
 	}
 	weight_groups = { repeatable }
